@@ -1,11 +1,11 @@
 import time
 import datetime
-import pygame
+import pygame # type: ignore
 
 
 def set_alarm(alarm_time):
     print(f"Alarm set for {alarm_time}")
-    sound_file = "saber-excalibur-sound-effect-fate-zero-made-with-Voicemod.mp3"
+    sound_file = "hd-stardust-crusaders-za-warudo_1.mp3"
     is_running = True
 
     while is_running:
@@ -13,7 +13,7 @@ def set_alarm(alarm_time):
         print(current_time)
 
         if current_time == alarm_time:
-            print("EXCALIBURR!!")
+            print("ZA WARUDO!!")
             is_running = False 
 
             pygame.mixer.init()
